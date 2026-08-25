@@ -30,6 +30,9 @@
   align-items: center;
   justify-content: space-between;
   height: var(--header-height);
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-inline: 1.5rem;
 }
 .header{
     position: fixed;
@@ -109,12 +112,12 @@ html{
 }
 .home{
     background-color: var(--first-color);
-    width: 82.5%;
-   
 }
 .home-container {
     padding-block: 4rem 1rem;
     row-gap: 3rem;
+    max-width: 1400px;
+    margin: 0 auto;
 }
 .home-data{
     position: relative;
@@ -178,16 +181,14 @@ html{
     hsl(20, 90%, 50%) 50%,
     hsl(10, 80%, 40%) 100%
   );
-  background-size: 82.5%;
   transition: background 1s ease-in-out;
- 
-  color: #fff; 
-  width: 82.5%;
- 
+  color: #fff;
 }
 .about-container{
     padding-bottom: 3rem;
     row-gap: 9rem;
+    max-width: 1400px;
+    margin: 0 auto;
 }
 .about-data{
     text-align: center;
@@ -288,6 +289,15 @@ box-shadow: 0 8px 24px;
 background: transparent;
 border: solid black;
 }
+.order{
+    width: 100%;
+}
+.order-header{
+    text-align: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 0;
+}
 #order span{
     color: var(--first-color);
 }
@@ -299,9 +309,11 @@ border: solid black;
     grid-template-columns: repeat(4, 1fr); 
     gap: 2rem; 
     padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
   }
 .menu-section{
-    width: 82.5%;
+    width: 100%;
 }
 .order-now-btn {
     background-color: var(--first-color);
@@ -375,7 +387,6 @@ border: solid black;
 }
 .combo{
     background-color:lawngreen;
-    width: 82.5%;
 }
 .combo .section-title span{
     color: var(--white-color);
@@ -385,6 +396,8 @@ border: solid black;
 }
 .combo-container{
     padding-block: 4rem 9rem;
+    max-width: 1400px;
+    margin: 0 auto;
 }
 .combo-content{
     position: relative;
@@ -462,12 +475,14 @@ border: solid black;
     font-family: var(--second-font);
 }
 .contact{
-    width: 82.5%;
+    width: 100%;
 }
 .contact-container{
     padding-block:4rem 3rem;
     row-gap: 3rem;
     justify-content: center;
+    max-width: 1400px;
+    margin: 0 auto;
 }
 .contact-data{
     position: relative;
@@ -555,11 +570,13 @@ transform: translateY(-.25rem);
 .footer{
     background-color: var(--first-color);
     padding-block: 3rem 2rem;
-    width: 82.5%;
+    width: 100%;
 }
 .footer-container,
 .footer-content{
     row-gap: 3rem;
+    max-width: 1400px;
+    margin: 0 auto;
 }
 .footer-logo{
     display: flex;
@@ -671,24 +688,6 @@ transform: translateY(-.25rem);
     .order-container{
         grid-template-columns: 400px;
         justify-content: center;
-    }
-    .home{
-        width: 83%;
-    }
-    .about{
-         width: 83%;
-    }
-    .combo{
-        width: 83%;
-    }
-    .order{
-         width: 83%;
-    }
-    .contact{
-         width: 83%;
-    }
-    .footer{
-        width: 83%;
     }
  }
  @media screen and (min-width: 1150px) {
@@ -1018,9 +1017,6 @@ transform: translateY(-.25rem);
 .about-image2{
     margin-left: 3rem; 
 }
-.order h2{
-   
-}
 .combo-image{
     width: 90%;
 }
@@ -1040,6 +1036,9 @@ transform: translateY(-.25rem);
 }
 .combo-info span{
     padding: 0;
+}
+.container{
+    padding-inline: 1rem;
 }
  }
  @media screen and (max-width:563px){
@@ -1084,8 +1083,9 @@ color: var(--black-color);
     height: auto;
  }
  .container{
-    max-width: 1120px;
-    margin-inline: 1.5rem;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
     padding-inline: 1.5rem;
  }
  .grid{
@@ -1093,12 +1093,16 @@ color: var(--black-color);
     gap: 1.5rem;
  }
  .section-title, .section-subtitle{
-text-align: center;
-font-family: var(--second-font);
+    text-align: center;
+    font-family: var(--second-font);
+ }
+ .section{
+    padding-inline: 1.5rem;
  }
  .section-title{
     font-size: var(--big-font-size);
     margin-bottom: 1rem;
+    padding-inline: 1.5rem;
  }
  .section-subtitle{
     display: block;
@@ -1118,29 +1122,21 @@ html, body {
     width: 100%;
     overflow-x: hidden;
   }
-/
-.container {
-    max-width: none !important;
-    width: 100% !important;
-    margin: 0 !important;        
-    padding-inline: 1.5rem;      
-  }
-  
-  
+
   .home,
   .about,
   .combo,
   .contact,
   .footer,
-  .menu-section {
-    width: 100% !important;
-    background-size: 100% !important;
+  .menu-section,
+  .order {
+    width: 100%;
   }
 
   main {
     padding-top: var(--header-height);
-    overflow: visible; 
-  }  
+    overflow: hidden; 
+  }
   
   
 
