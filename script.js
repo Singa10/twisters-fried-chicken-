@@ -1,99 +1,244 @@
-const navMenu = document.getElementById('nav-menu')
-const navToggle = document.getElementById('nav-toggle')
-const navClose = document.getElementById('nav-close')
+// ============================================
+// Modern Rozi Traditional Foods JavaScript
+// ============================================
 
-  if(navToggle){
-    navToggle.addEventListener('click', () => {
-      navMenu.classList.add('show-menu')
-    })
+// Mobile Navigation
+const navMenu = document.getElementById('nav-menu');
+const navToggle = document.getElementById('nav-toggle');
+const navClose = document.getElementById('nav-close');
+
+if (navToggle) {
+  navToggle.addEventListener('click', () => {
+    navMenu.classList.add('show-menu');
+  });
+}
+
+if (navClose) {
+  navClose.addEventListener('click', () => {
+    navMenu.classList.remove('show-menu');
+  });
+}
+
+// Close menu when clicking nav links
+const navLinks = document.querySelectorAll('.nav-link');
+navLinks.forEach(link => {
+  link.addEventListener('click', () => {
+    navMenu.classList.remove('show-menu');
+  });
+});
+
+// Header Shadow on Scroll
+window.addEventListener('scroll', () => {
+  const header = document.getElementById('header');
+  if (window.scrollY >= 50) {
+    header.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.1)';
+  } else {
+    header.style.boxShadow = '0 2px 4px rgba(0, 0, 0, 0.05)';
   }
+});
 
-  if(navClose){
-    navClose.addEventListener('click', () => {
-      navMenu.classList.remove('show-menu')
-    });
+// Active Section Navigation
+const sections = document.querySelectorAll('section[id]');
+
+const scrollActive = () => {
+  const scrollY = window.pageYOffset;
+
+  sections.forEach(current => {
+    const sectionHeight = current.offsetHeight;
+    const sectionTop = current.offsetTop - 100;
+    const sectionId = current.getAttribute('id');
+    const sectionsClass = document.querySelector('.nav-menu a[href*=' + sectionId + ']');
+
+    if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+      sectionsClass?.classList.add('active-link');
+    } else {
+      sectionsClass?.classList.remove('active-link');
+    }
+  });
+};
+
+window.addEventListener('scroll', scrollActive);
+
+// Scroll to Top Button
+const scrollUp = document.getElementById('scroll-up');
+
+const scrollTopFunction = () => {
+  if (window.scrollY >= 350) {
+    scrollUp.classList.add('show-scroll');
+  } else {
+    scrollUp.classList.remove('show-scroll');
   }
+};
 
+window.addEventListener('scroll', scrollTopFunction);
 
-  const navlink=document.querySelectorAll('.nav-link')
-  const linkAction=() =>{
-    const navMenu=document.getElementById('nav-menu')
-    navMenu.classList.remove('show-menu')
+// Order Modal
+const modal = document.getElementById('orderModal');
+const orderButtons = document.querySelectorAll('.btn-order');
+const modalClose = document.querySelector('.modal-close');
+
+orderButtons.forEach(button => {
+  button.addEventListener('click', (e) => {
+    e.preventDefault();
+    const item = button.getAttribute('data-item');
+    const price = button.getAttribute('data-price');
+    
+    document.getElementById('modalItem').value = item;
+    document.getElementById('modalPrice').value = price + ' ETB';
+    document.getElementById('modalItemDisplay').value = item;
+    document.getElementById('modalPriceDisplay').value = price + ' ETB';
+    
+    modal.classList.add('active');
+    modal.style.display = 'flex';
+  });
+});
+
+if (modalClose) {
+  modalClose.addEventListener('click', () => {
+    modal.classList.remove('active');
+    setTimeout(() => {
+      modal.style.display = 'none';
+    }, 300);
+  });
+}
+
+// Close modal when clicking outside
+window.addEventListener('click', (e) => {
+  if (e.target === modal) {
+    modal.classList.remove('active');
+    setTimeout(() => {
+      modal.style.display = 'none';
+    }, 300);
   }
-  navlink.forEach(n => n.addEventListener('click',linkAction))
+});
 
-  
-  const shadowHeader=() =>{
-    const header=document.getElementById('header')
-    this.scrollY >= 50 ? header.classList.add('shadow-header')
-: header.classList.remove('shadow-header')
-  }
-  window.addEventListener('scroll', shadowHeader)
+// Newsletter Form
+const newsletterForm = document.querySelector('.newsletter-form');
+if (newsletterForm) {
+  newsletterForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const email = newsletterForm.querySelector('input[type="email"]').value;
+    
+    // Here you would typically send this to your backend
+    alert(`Thank you for subscribing with: ${email}`);
+    newsletterForm.reset();
+  });
+}
 
+// Smooth Scroll for all links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    
+    if (target) {
+      const headerHeight = document.getElementById('header').offsetHeight;
+      const targetPosition = target.offsetTop - headerHeight;
+      
+      window.scrollTo({
+        top: targetPosition,
+        behavior: 'smooth'
+      });
+    }
+  });
+});
 
-  const scrollup=()=>{
-    const scrollup=document.getElementById('scroll-up')
-    this.scrollY >= 350 ? scrollup.classList.add('show-scroll') :  scrollup.classList.remove('show-scroll')
-  }
-  window.addEventListener('scroll',scrollup)
-
-  const sections=document.querySelectorAll('section[id]')
-  const scrollActive = () =>{
-    const scrollDown = window.scrollY
-    sections.forEach(current =>{
-      const sectionHeight=current.offsetHeight,
-      sectionTop=current.offsetTop - 58,
-      sectionId=current.getAttribute('id'),
-      sectionsClass = document.querySelector('.nav-menu a[href*=' + sectionId + ']');
-      if(scrollDown > sectionTop && scrollDown <= sectionTop + sectionHeight){
-        sectionsClass.classList.add('active-link')
-      }else{
-        sectionsClass.classList.remove('active-link')
-      }
-
-    })
-  }
-  window.addEventListener('scroll',scrollActive)
-
-
-  const sr=ScrollReveal({
-    origin: 'top',
+// ScrollReveal Animations
+if (typeof ScrollReveal !== 'undefined') {
+  const sr = ScrollReveal({
+    origin: 'bottom',
     distance: '60px',
-    duration: 2000,
-    delay: 300,
-  })
-  sr.reveal(`.home-data`,`.about-data`,`.footer-container`)
-  sr.reveal(`.home-data`,{delay:1000})
-  sr.reveal(`.home-images`,{delay:1000})
-  sr.reveal(`.home-1`,{delay:1000, scale:0 ,rotate: {z :45}})
-  sr.reveal(`.home-2,.home-3`,{delay:1400, scale:0 ,rotate: {z :45}})
-  sr.reveal(`.home-4`,{delay:1700, scale:0 ,rotate: {z :45}})
-  sr.reveal(`.home-5`,{delay:1800, scale:0 ,rotate: {z :45}})
-  sr.reveal(`.about-image1`,{delay:600, origin:'right'})
-  sr.reveal(`.about-image2`,{delay:800, origin:'left'})
-  sr.reveal(`.about-tooltip1`,{delay:1600, origin:'left'})
-  sr.reveal(`.about-tooltip2`,{delay:1800, origin:'right'})
-  sr.reveal(`.menu1`,{delay:600, origin:'right'})
-  sr.reveal(`.menu2`,{delay:700, origin:'left'})
-  sr.reveal(`.menu3`,{delay:800, origin:'right'})
-  sr.reveal(`.menu4`,{delay:900, origin:'left'})
-  sr.reveal(`.menu5`,{delay:1000, origin:'right'})
-  sr.reveal(`.menu6`,{delay:1100, origin:'left'})
-  sr.reveal(`.menu7`,{delay:1200, origin:'right'})
-  sr.reveal(`.menu8`,{delay:1300, origin:'left'})
-  sr.reveal(`.order-card:nth-child(1)`,{origin:'right'})
-  sr.reveal(`.order-card:nth-child(2)`,{ origin:'left'})
-  sr.reveal(`.order-tooltip1`,{delay:800, origin:'right'})
-  sr.reveal(`.order-tooltip2`,{delay:800, origin:'left'})
-  sr.reveal(`.combo-titles`,{origin:'bottom'})
-  sr.reveal(`.combo-image`,{delay:1000})
-  sr.reveal(`.combo-data`,{delay:1600})
-  sr.reveal(`.combo-numbers`,{delay:1600,origin:'bottom'})
-  sr.reveal(`.contact-data`,{origin:'right'})
-  sr.reveal(`.contact-info`,{origin:'left'})
-  sr.reveal(`.contact-image1`,{delay:1000,distance:0,scale:0,rotate:{z: -45}})
-  sr.reveal(`.contact-image2`,{delay:1200,distance:0,scale:0,rotate:{z: 45}})
-  sr.reveal(`.contact-1`,{delay:1400,scale:0,rotate:{z: 45}})
-  sr.reveal(`.contact-3`,{delay:1600,scale:0,rotate:{z: 45}})
-  sr.reveal(`.contact-2`,{delay:1800,scale:0,rotate:{z: 45}})
-  sr.reveal(`.contact-4`,{delay:2000,scale:0,rotate:{z: 45}})
+    duration: 1000,
+    delay: 200,
+    reset: false
+  });
+
+  // Hero Section
+  sr.reveal('.hero-badge', { delay: 300 });
+  sr.reveal('.hero-title', { delay: 400 });
+  sr.reveal('.hero-description', { delay: 500 });
+  sr.reveal('.hero-buttons', { delay: 600 });
+  sr.reveal('.hero-stats', { delay: 700 });
+  sr.reveal('.hero-image-wrapper', { delay: 400, origin: 'right' });
+
+  // Section Headers
+  sr.reveal('.section-badge', { delay: 200 });
+  sr.reveal('.section-title', { delay: 300 });
+  sr.reveal('.section-description', { delay: 400 });
+
+  // About Section
+  sr.reveal('.about-image-grid', { delay: 300, origin: 'left' });
+  sr.reveal('.about-text', { delay: 400, origin: 'right' });
+  sr.reveal('.feature-item', { 
+    delay: 300, 
+    interval: 100,
+    origin: 'left' 
+  });
+
+  // Menu Cards
+  sr.reveal('.menu-card', { 
+    delay: 200, 
+    interval: 150,
+    origin: 'bottom'
+  });
+
+  // Specialty Cards
+  sr.reveal('.specialty-card', { 
+    delay: 200, 
+    interval: 200,
+    origin: 'bottom'
+  });
+
+  // Contact Section
+  sr.reveal('.contact-info', { delay: 300, origin: 'left' });
+  sr.reveal('.contact-form-wrapper', { delay: 400, origin: 'right' });
+  sr.reveal('.contact-item', { 
+    delay: 300, 
+    interval: 100 
+  });
+
+  // Footer
+  sr.reveal('.footer-col', { 
+    delay: 200, 
+    interval: 100,
+    origin: 'bottom' 
+  });
+}
+
+// Animate floating cards
+const floatingCards = document.querySelectorAll('.floating-card');
+floatingCards.forEach((card, index) => {
+  card.style.animationDelay = `${index * 0.5}s`;
+});
+
+// Loading Animation
+window.addEventListener('load', () => {
+  document.body.classList.add('loaded');
+});
+
+// Add parallax effect to hero section
+window.addEventListener('scroll', () => {
+  const scrolled = window.pageYOffset;
+  const parallax = document.querySelector('.hero-image-bg');
+  
+  if (parallax) {
+    parallax.style.transform = `translateY(${scrolled * 0.5}px)`;
+  }
+});
+
+// Add hover effect to menu cards
+const menuCards = document.querySelectorAll('.menu-card');
+menuCards.forEach(card => {
+  card.addEventListener('mouseenter', function() {
+    this.style.zIndex = '10';
+  });
+  
+  card.addEventListener('mouseleave', function() {
+    this.style.zIndex = '1';
+  });
+});
+
+// Console message
+console.log('%c🍽️ Rozi Traditional Foods', 'color: #d4621f; font-size: 24px; font-weight: bold;');
+console.log('%cWebsite developed by Singasoft', 'color: #2d5016; font-size: 14px;');
+console.log('%cExperience authentic Ethiopian cuisine!', 'color: #666; font-size: 12px;');
