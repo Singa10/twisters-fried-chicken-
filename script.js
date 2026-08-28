@@ -242,3 +242,136 @@ menuCards.forEach(card => {
 console.log('%c🍽️ Rozi Traditional Foods', 'color: #d4621f; font-size: 24px; font-weight: bold;');
 console.log('%cWebsite developed by Singasoft', 'color: #2d5016; font-size: 14px;');
 console.log('%cExperience authentic Ethiopian cuisine!', 'color: #666; font-size: 12px;');
+
+
+// ============================================
+// Language Selector Functionality
+// ============================================
+
+// Language selector elements
+const languageBtn = document.getElementById('languageBtn');
+const languageDropdown = document.getElementById('languageDropdown');
+const langOptions = document.querySelectorAll('.lang-option');
+
+// Toggle language dropdown
+if (languageBtn) {
+  languageBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    languageDropdown.classList.toggle('show');
+  });
+}
+
+// Close dropdown when clicking outside
+document.addEventListener('click', (e) => {
+  if (languageDropdown && !languageDropdown.contains(e.target) && e.target !== languageBtn) {
+    languageDropdown.classList.remove('show');
+  }
+});
+
+// Language selection
+langOptions.forEach(option => {
+  option.addEventListener('click', () => {
+    const lang = option.getAttribute('data-lang');
+    
+    // Add transition effect
+    document.body.classList.add('lang-transition');
+    
+    // Change language
+    if (typeof changeLanguage === 'function') {
+      changeLanguage(lang);
+    }
+    
+    // Update active state
+    langOptions.forEach(opt => opt.classList.remove('active'));
+    option.classList.add('active');
+    
+    // Remove transition class
+    setTimeout(() => {
+      document.body.classList.remove('lang-transition');
+    }, 300);
+    
+    // Show success message
+    showLanguageChangeMessage(lang);
+  });
+});
+
+// Show language change confirmation
+function showLanguageChangeMessage(lang) {
+  const messages = {
+    en: 'Language changed to English',
+    om: 'Afaan Oromo tti jijjiirame',
+    am: 'ቋንቋ ወደ አማርኛ ተቀይሯል'
+  };
+  
+  // Create temporary message element
+  const messageEl = document.createElement('div');
+  messageEl.style.cssText = `
+    position: fixed;
+    bottom: 100px;
+    right: 30px;
+    background: linear-gradient(135deg, #d4621f 0%, #ff8142 100%);
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 10000;
+    animation: slideInRight 0.3s ease;
+    font-weight: 600;
+  `;
+  messageEl.textContent = messages[lang] || messages.en;
+  
+  document.body.appendChild(messageEl);
+  
+  // Remove message after 3 seconds
+  setTimeout(() => {
+    messageEl.style.animation = 'slideOutRight 0.3s ease';
+    setTimeout(() => {
+      document.body.removeChild(messageEl);
+    }, 300);
+  }, 3000);
+}
+
+// Initialize language on page load
+window.addEventListener('DOMContentLoaded', () => {
+  if (typeof updateContent === 'function') {
+    updateContent();
+  }
+  
+  // Set active language option
+  const savedLang = localStorage.getItem('roziLang') || 'en';
+  langOptions.forEach(option => {
+    if (option.getAttribute('data-lang') === savedLang) {
+      option.classList.add('active');
+    }
+  });
+});
+
+// Add CSS animations for language change message
+const style = document.createElement('style');
+style.textContent = `
+  @keyframes slideInRight {
+    from {
+      transform: translateX(400px);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes slideOutRight {
+    from {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    to {
+      transform: translateX(400px);
+      opacity: 0;
+    }
+  }
+`;
+document.head.appendChild(style);
+
+console.log('%c🌍 Multilingual Support Active', 'color: #d4621f; font-size: 16px; font-weight: bold;');
+console.log('%cLanguages: English | Afaan Oromo | አማርኛ', 'color: #2d5016; font-size: 12px;');

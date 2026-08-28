@@ -24,17 +24,38 @@
     </a>
     <div class="nav-menu" id="nav-menu"> 
         <ul class="nav-list">
-            <li><a href="#home" class="nav-link active-link">Home</a></li>
-            <li><a href="#about" class="nav-link">Our Story</a></li>
-            <li><a href="#menu" class="nav-link">Menu</a></li>
-            <li><a href="#specialties" class="nav-link">Specialties</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li><a href="#home" class="nav-link active-link" data-translate="nav.home">Home</a></li>
+            <li><a href="#about" class="nav-link" data-translate="nav.ourStory">Our Story</a></li>
+            <li><a href="#menu" class="nav-link" data-translate="nav.menu">Menu</a></li>
+            <li><a href="#specialties" class="nav-link" data-translate="nav.specialties">Specialties</a></li>
+            <li><a href="#contact" class="nav-link" data-translate="nav.contact">Contact</a></li>
         </ul>
         <div class="nav-close" id="nav-close">
             <i class="ri-close-line"></i>
         </div>
     </div>
     <div class="nav-actions">
+        <!-- Language Selector -->
+        <div class="language-selector">
+            <button class="language-btn" id="languageBtn">
+                <i class="ri-translate-2"></i>
+                <span class="current-lang">EN</span>
+            </button>
+            <div class="language-dropdown" id="languageDropdown">
+                <button class="lang-option" data-lang="en">
+                    <span class="lang-flag">🇬🇧</span>
+                    <span>English</span>
+                </button>
+                <button class="lang-option" data-lang="om">
+                    <span class="lang-flag">🇪🇹</span>
+                    <span>Afaan Oromo</span>
+                </button>
+                <button class="lang-option" data-lang="am">
+                    <span class="lang-flag">🇪🇹</span>
+                    <span>አማርኛ</span>
+                </button>
+            </div>
+        </div>
         <a href="tel:+251900085951" class="nav-phone">
             <i class="ri-phone-fill"></i>
         </a>
@@ -51,40 +72,40 @@
         <div class="hero-overlay"></div>
         <div class="hero-container container">
             <div class="hero-content">
-                <span class="hero-badge">🌾 Authentic Traditional Foods</span>
-                <h1 class="hero-title">
+                <span class="hero-badge" data-translate="hero.badge">🌾 Authentic Traditional Foods</span>
+                <h1 class="hero-title" data-translate="hero.title">
                     Taste the <span class="gradient-text">Heritage</span><br>
                     of Ethiopia
                 </h1>
-                <p class="hero-description">
+                <p class="hero-description" data-translate="hero.description">
                     Experience the rich flavors and timeless recipes passed down through generations. 
                     Every dish tells a story of tradition, culture, and love.
                 </p>
                 <div class="hero-buttons">
                     <a href="#menu" class="btn btn-primary">
-                        <span>Explore Menu</span>
+                        <span data-translate="hero.exploreBtn">Explore Menu</span>
                         <i class="ri-arrow-right-line"></i>
                     </a>
                     <a href="#about" class="btn btn-outline">
-                        <span>Our Story</span>
+                        <span data-translate="hero.storyBtn">Our Story</span>
                     </a>
                 </div>
                 
                 <!-- Stats -->
                 <div class="hero-stats">
                     <div class="stat-item">
-                        <h3>10+</h3>
-                        <p>Years Experience</p>
+                        <h3 data-translate="hero.stat1Title">10+</h3>
+                        <p data-translate="hero.stat1Text">Years Experience</p>
                     </div>
                     <div class="stat-divider"></div>
                     <div class="stat-item">
-                        <h3>50+</h3>
-                        <p>Traditional Dishes</p>
+                        <h3 data-translate="hero.stat2Title">50+</h3>
+                        <p data-translate="hero.stat2Text">Traditional Dishes</p>
                     </div>
                     <div class="stat-divider"></div>
                     <div class="stat-item">
-                        <h3>100%</h3>
-                        <p>Authentic Recipes</p>
+                        <h3 data-translate="hero.stat3Title">100%</h3>
+                        <p data-translate="hero.stat3Text">Authentic Recipes</p>
                     </div>
                 </div>
             </div>
@@ -95,14 +116,14 @@
                 <div class="floating-card card-1">
                     <i class="ri-restaurant-line"></i>
                     <div>
-                        <p class="card-label">Special Dish</p>
+                        <p class="card-label" data-translate="hero.specialDish">Special Dish</p>
                         <h4>Doro Wat</h4>
                     </div>
                 </div>
                 <div class="floating-card card-2">
                     <i class="ri-star-fill"></i>
                     <div>
-                        <p class="card-label">Rating</p>
+                        <p class="card-label" data-translate="hero.rating">Rating</p>
                         <h4>4.9 ⭐</h4>
                     </div>
                 </div>
@@ -112,7 +133,7 @@
         <!-- Scroll Indicator -->
         <div class="scroll-indicator">
             <div class="mouse"></div>
-            <p>Scroll to explore</p>
+            <p data-translate="hero.scrollText">Scroll to explore</p>
         </div>
     </section>
 
@@ -120,9 +141,9 @@
     <section class="about section" id="about">
         <div class="about-container container">
             <div class="section-header">
-                <span class="section-badge">Our Story</span>
-                <h2 class="section-title">Preserving Traditions,<br><span class="gradient-text">One Dish at a Time</span></h2>
-                <p class="section-description">
+                <span class="section-badge" data-translate="about.badge">Our Story</span>
+                <h2 class="section-title" data-translate="about.title">Preserving Traditions,<br><span class="gradient-text">One Dish at a Time</span></h2>
+                <p class="section-description" data-translate="about.description">
                     For over a decade, Rozi Traditional Foods has been serving authentic Ethiopian cuisine 
                     with recipes passed down through generations.
                 </p>
@@ -134,7 +155,7 @@
                         <img src="imagess/burato.jpg" alt="Traditional Ethiopian Dish" class="about-img">
                         <div class="img-badge">
                             <i class="ri-award-fill"></i>
-                            <span>Award Winning</span>
+                            <span data-translate="about.awardBadge">Award Winning</span>
                         </div>
                     </div>
                     <div class="about-img-wrapper">
@@ -146,13 +167,13 @@
                 </div>
                 
                 <div class="about-text">
-                    <h3>A Journey Through Ethiopian Heritage</h3>
-                    <p>
+                    <h3 data-translate="about.heading">A Journey Through Ethiopian Heritage</h3>
+                    <p data-translate="about.paragraph1">
                         At Rozi Traditional Foods, we believe that every meal is a celebration of culture, 
                         history, and family. Our kitchen is where ancient recipes meet passionate cooking, 
                         creating an unforgettable dining experience.
                     </p>
-                    <p>
+                    <p data-translate="about.paragraph2">
                         From the aromatic spices of our signature wats to the soft, spongy texture of 
                         fresh injera, every dish is crafted with love and respect for Ethiopian culinary traditions.
                     </p>
@@ -163,8 +184,8 @@
                                 <i class="ri-leaf-line"></i>
                             </div>
                             <div class="feature-text">
-                                <h4>Fresh Ingredients</h4>
-                                <p>100% organic and locally sourced</p>
+                                <h4 data-translate="about.feature1Title">Fresh Ingredients</h4>
+                                <p data-translate="about.feature1Text">100% organic and locally sourced</p>
                             </div>
                         </div>
                         <div class="feature-item">
@@ -172,8 +193,8 @@
                                 <i class="ri-time-line"></i>
                             </div>
                             <div class="feature-text">
-                                <h4>Traditional Methods</h4>
-                                <p>Time-honored cooking techniques</p>
+                                <h4 data-translate="about.feature2Title">Traditional Methods</h4>
+                                <p data-translate="about.feature2Text">Time-honored cooking techniques</p>
                             </div>
                         </div>
                         <div class="feature-item">
@@ -181,14 +202,14 @@
                                 <i class="ri-heart-line"></i>
                             </div>
                             <div class="feature-text">
-                                <h4>Made with Love</h4>
-                                <p>Every dish prepared with care</p>
+                                <h4 data-translate="about.feature3Title">Made with Love</h4>
+                                <p data-translate="about.feature3Text">Every dish prepared with care</p>
                             </div>
                         </div>
                     </div>
                     
                     <a href="#menu" class="btn btn-primary">
-                        <span>View Our Menu</span>
+                        <span data-translate="about.viewMenuBtn">View Our Menu</span>
                         <i class="ri-arrow-right-line"></i>
                     </a>
                 </div>
@@ -200,9 +221,9 @@
     <section class="menu section" id="menu">
         <div class="menu-container container">
             <div class="section-header">
-                <span class="section-badge">Our Menu</span>
-                <h2 class="section-title">Discover Our <span class="gradient-text">Traditional Delights</span></h2>
-                <p class="section-description">
+                <span class="section-badge" data-translate="menu.badge">Our Menu</span>
+                <h2 class="section-title" data-translate="menu.title">Discover Our <span class="gradient-text">Traditional Delights</span></h2>
+                <p class="section-description" data-translate="menu.description">
                     Each dish is prepared with authentic Ethiopian spices and traditional cooking methods
                 </p>
             </div>
@@ -211,14 +232,14 @@
                 <div class="menu-card">
                     <div class="menu-card-image">
                         <img src="imagess/burato.jpg" alt="Beyaynetu">
-                        <span class="menu-badge">Popular</span>
+                        <span class="menu-badge" data-translate="menu.popular">Popular</span>
                     </div>
                     <div class="menu-card-content">
                         <div class="menu-card-header">
-                            <h3>Beyaynetu</h3>
+                            <h3 data-translate="menu.beyaynetu.name">Beyaynetu</h3>
                             <span class="price">450 ETB</span>
                         </div>
-                        <p>Vegetarian combo platter with variety of traditional wats and vegetables</p>
+                        <p data-translate="menu.beyaynetu.desc">Vegetarian combo platter with variety of traditional wats and vegetables</p>
                         <div class="menu-card-footer">
                             <span class="spice-level">
                                 <i class="ri-fire-fill"></i>
@@ -226,7 +247,7 @@
                                 <i class="ri-fire-line"></i>
                             </span>
                             <button class="btn-order" data-item="Beyaynetu" data-price="450">
-                                <i class="ri-shopping-cart-line"></i> Order Now
+                                <i class="ri-shopping-cart-line"></i> <span data-translate="menu.orderNow">Order Now</span>
                             </button>
                         </div>
                     </div>
@@ -235,14 +256,14 @@
                 <div class="menu-card">
                     <div class="menu-card-image">
                         <img src="imagess/chororsa.webp" alt="Doro Wat">
-                        <span class="menu-badge chef-special">Chef's Special</span>
+                        <span class="menu-badge chef-special" data-translate="menu.chefSpecial">Chef's Special</span>
                     </div>
                     <div class="menu-card-content">
                         <div class="menu-card-header">
-                            <h3>Doro Wat</h3>
+                            <h3 data-translate="menu.doroWat.name">Doro Wat</h3>
                             <span class="price">550 ETB</span>
                         </div>
-                        <p>Spicy chicken stew with hard-boiled egg, served with injera</p>
+                        <p data-translate="menu.doroWat.desc">Spicy chicken stew with hard-boiled egg, served with injera</p>
                         <div class="menu-card-footer">
                             <span class="spice-level">
                                 <i class="ri-fire-fill"></i>
@@ -250,7 +271,7 @@
                                 <i class="ri-fire-fill"></i>
                             </span>
                             <button class="btn-order" data-item="Doro Wat" data-price="550">
-                                <i class="ri-shopping-cart-line"></i> Order Now
+                                <i class="ri-shopping-cart-line"></i> <span data-translate="menu.orderNow">Order Now</span>
                             </button>
                         </div>
                     </div>
@@ -262,10 +283,10 @@
                     </div>
                     <div class="menu-card-content">
                         <div class="menu-card-header">
-                            <h3>Tibs</h3>
+                            <h3 data-translate="menu.tibs.name">Tibs</h3>
                             <span class="price">600 ETB</span>
                         </div>
-                        <p>Sautéed meat with vegetables, onions, and traditional spices</p>
+                        <p data-translate="menu.tibs.desc">Sautéed meat with vegetables, onions, and traditional spices</p>
                         <div class="menu-card-footer">
                             <span class="spice-level">
                                 <i class="ri-fire-fill"></i>
@@ -273,7 +294,7 @@
                                 <i class="ri-fire-line"></i>
                             </span>
                             <button class="btn-order" data-item="Tibs" data-price="600">
-                                <i class="ri-shopping-cart-line"></i> Order Now
+                                <i class="ri-shopping-cart-line"></i> <span data-translate="menu.orderNow">Order Now</span>
                             </button>
                         </div>
                     </div>
@@ -282,14 +303,14 @@
                 <div class="menu-card">
                     <div class="menu-card-image">
                         <img src="imagess/michu.jpg" alt="Kitfo">
-                        <span class="menu-badge new">New</span>
+                        <span class="menu-badge new" data-translate="menu.new">New</span>
                     </div>
                     <div class="menu-card-content">
                         <div class="menu-card-header">
-                            <h3>Kitfo</h3>
+                            <h3 data-translate="menu.kitfo.name">Kitfo</h3>
                             <span class="price">650 ETB</span>
                         </div>
-                        <p>Ethiopian steak tartare seasoned with spiced butter and mitmita</p>
+                        <p data-translate="menu.kitfo.desc">Ethiopian steak tartare seasoned with spiced butter and mitmita</p>
                         <div class="menu-card-footer">
                             <span class="spice-level">
                                 <i class="ri-fire-fill"></i>
@@ -297,7 +318,7 @@
                                 <i class="ri-fire-fill"></i>
                             </span>
                             <button class="btn-order" data-item="Kitfo" data-price="650">
-                                <i class="ri-shopping-cart-line"></i> Order Now
+                                <i class="ri-shopping-cart-line"></i> <span data-translate="menu.orderNow">Order Now</span>
                             </button>
                         </div>
                     </div>
@@ -309,10 +330,10 @@
                     </div>
                     <div class="menu-card-content">
                         <div class="menu-card-header">
-                            <h3>Shiro Wat</h3>
+                            <h3 data-translate="menu.shiro.name">Shiro Wat</h3>
                             <span class="price">350 ETB</span>
                         </div>
-                        <p>Chickpea flour stew with authentic Ethiopian spices</p>
+                        <p data-translate="menu.shiro.desc">Chickpea flour stew with authentic Ethiopian spices</p>
                         <div class="menu-card-footer">
                             <span class="spice-level">
                                 <i class="ri-fire-fill"></i>
@@ -320,7 +341,7 @@
                                 <i class="ri-fire-line"></i>
                             </span>
                             <button class="btn-order" data-item="Shiro Wat" data-price="350">
-                                <i class="ri-shopping-cart-line"></i> Order Now
+                                <i class="ri-shopping-cart-line"></i> <span data-translate="menu.orderNow">Order Now</span>
                             </button>
                         </div>
                     </div>
@@ -332,10 +353,10 @@
                     </div>
                     <div class="menu-card-content">
                         <div class="menu-card-header">
-                            <h3>Gomen</h3>
+                            <h3 data-translate="menu.gomen.name">Gomen</h3>
                             <span class="price">300 ETB</span>
                         </div>
-                        <p>Collard greens cooked with garlic, ginger, and spices</p>
+                        <p data-translate="menu.gomen.desc">Collard greens cooked with garlic, ginger, and spices</p>
                         <div class="menu-card-footer">
                             <span class="spice-level">
                                 <i class="ri-fire-fill"></i>
@@ -343,7 +364,7 @@
                                 <i class="ri-fire-line"></i>
                             </span>
                             <button class="btn-order" data-item="Gomen" data-price="300">
-                                <i class="ri-shopping-cart-line"></i> Order Now
+                                <i class="ri-shopping-cart-line"></i> <span data-translate="menu.orderNow">Order Now</span>
                             </button>
                         </div>
                     </div>
@@ -356,9 +377,9 @@
     <section class="specialties section" id="specialties">
         <div class="specialties-container container">
             <div class="section-header">
-                <span class="section-badge">Special Combos</span>
-                <h2 class="section-title">Our <span class="gradient-text">Signature Platters</span></h2>
-                <p class="section-description">
+                <span class="section-badge" data-translate="specialties.badge">Special Combos</span>
+                <h2 class="section-title" data-translate="specialties.title">Our <span class="gradient-text">Signature Platters</span></h2>
+                <p class="section-description" data-translate="specialties.description">
                     Perfect for sharing with family and friends
                 </p>
             </div>
@@ -368,18 +389,18 @@
                     <div class="specialty-number">01</div>
                     <img src="images/combo-img.png" alt="Family Platter" class="specialty-img">
                     <div class="specialty-content">
-                        <h3>Family Feast</h3>
-                        <p>A generous selection of our most popular dishes, perfect for 4-5 people</p>
+                        <h3 data-translate="specialties.combo1.name">Family Feast</h3>
+                        <p data-translate="specialties.combo1.desc">A generous selection of our most popular dishes, perfect for 4-5 people</p>
                         <ul class="specialty-features">
-                            <li><i class="ri-check-line"></i> Doro Wat</li>
-                            <li><i class="ri-check-line"></i> Tibs</li>
-                            <li><i class="ri-check-line"></i> Beyaynetu</li>
-                            <li><i class="ri-check-line"></i> Fresh Injera</li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo1.item1">Doro Wat</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo1.item2">Tibs</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo1.item3">Beyaynetu</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo1.item4">Fresh Injera</span></li>
                         </ul>
                         <div class="specialty-footer">
                             <span class="specialty-price">1,800 ETB</span>
                             <button class="btn-order" data-item="Family Feast" data-price="1800">
-                                Order Now
+                                <span data-translate="specialties.orderNow">Order Now</span>
                             </button>
                         </div>
                     </div>
@@ -387,21 +408,21 @@
 
                 <div class="specialty-card featured">
                     <div class="specialty-number">02</div>
-                    <div class="featured-badge">Best Value</div>
+                    <div class="featured-badge" data-translate="specialties.bestValue">Best Value</div>
                     <img src="images/combo1.png" alt="Deluxe Combo" class="specialty-img">
                     <div class="specialty-content">
-                        <h3>Deluxe Combo</h3>
-                        <p>Premium selection with both meat and vegetarian options for 6-8 people</p>
+                        <h3 data-translate="specialties.combo2.name">Deluxe Combo</h3>
+                        <p data-translate="specialties.combo2.desc">Premium selection with both meat and vegetarian options for 6-8 people</p>
                         <ul class="specialty-features">
-                            <li><i class="ri-check-line"></i> Kitfo</li>
-                            <li><i class="ri-check-line"></i> Doro Wat</li>
-                            <li><i class="ri-check-line"></i> Full Vegetarian Platter</li>
-                            <li><i class="ri-check-line"></i> Traditional Coffee</li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo2.item1">Kitfo</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo2.item2">Doro Wat</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo2.item3">Full Vegetarian Platter</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo2.item4">Traditional Coffee</span></li>
                         </ul>
                         <div class="specialty-footer">
                             <span class="specialty-price">2,500 ETB</span>
                             <button class="btn-order" data-item="Deluxe Combo" data-price="2500">
-                                Order Now
+                                <span data-translate="specialties.orderNow">Order Now</span>
                             </button>
                         </div>
                     </div>
@@ -411,18 +432,18 @@
                     <div class="specialty-number">03</div>
                     <img src="images/Copilot_20250805_094608.png" alt="Vegan Delight" class="specialty-img">
                     <div class="specialty-content">
-                        <h3>Vegan Delight</h3>
-                        <p>100% plant-based traditional dishes for 3-4 people</p>
+                        <h3 data-translate="specialties.combo3.name">Vegan Delight</h3>
+                        <p data-translate="specialties.combo3.desc">100% plant-based traditional dishes for 3-4 people</p>
                         <ul class="specialty-features">
-                            <li><i class="ri-check-line"></i> Shiro Wat</li>
-                            <li><i class="ri-check-line"></i> Gomen</li>
-                            <li><i class="ri-check-line"></i> Misir Wat</li>
-                            <li><i class="ri-check-line"></i> Fresh Injera</li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo3.item1">Shiro Wat</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo3.item2">Gomen</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo3.item3">Misir Wat</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo3.item4">Fresh Injera</span></li>
                         </ul>
                         <div class="specialty-footer">
                             <span class="specialty-price">1,200 ETB</span>
                             <button class="btn-order" data-item="Vegan Delight" data-price="1200">
-                                Order Now
+                                <span data-translate="specialties.orderNow">Order Now</span>
                             </button>
                         </div>
                     </div>
@@ -436,9 +457,9 @@
         <div class="contact-container container">
             <div class="contact-content">
                 <div class="contact-info">
-                    <span class="section-badge">Get In Touch</span>
-                    <h2 class="section-title">Visit Us & Taste<br><span class="gradient-text">The Tradition</span></h2>
-                    <p>Come experience the authentic flavors of Ethiopia in a warm and welcoming atmosphere.</p>
+                    <span class="section-badge" data-translate="contact.badge">Get In Touch</span>
+                    <h2 class="section-title" data-translate="contact.title">Visit Us & Taste<br><span class="gradient-text">The Tradition</span></h2>
+                    <p data-translate="contact.description">Come experience the authentic flavors of Ethiopia in a warm and welcoming atmosphere.</p>
                     
                     <div class="contact-details">
                         <div class="contact-item">
@@ -446,8 +467,8 @@
                                 <i class="ri-map-pin-line"></i>
                             </div>
                             <div class="contact-text">
-                                <h4>Location</h4>
-                                <p>Addis Ababa, Bole<br>Near Atlas Hotel</p>
+                                <h4 data-translate="contact.locationTitle">Location</h4>
+                                <p data-translate="contact.locationText">Addis Ababa, Bole<br>Near Atlas Hotel</p>
                             </div>
                         </div>
 
@@ -456,8 +477,8 @@
                                 <i class="ri-phone-line"></i>
                             </div>
                             <div class="contact-text">
-                                <h4>Phone</h4>
-                                <p>+251 900 085 951<br>+251 949 292 418</p>
+                                <h4 data-translate="contact.phoneTitle">Phone</h4>
+                                <p data-translate="contact.phoneText">+251 900 085 951<br>+251 949 292 418</p>
                             </div>
                         </div>
 
@@ -466,14 +487,14 @@
                                 <i class="ri-time-line"></i>
                             </div>
                             <div class="contact-text">
-                                <h4>Hours</h4>
-                                <p>Open 24/7<br>We're always here for you</p>
+                                <h4 data-translate="contact.hoursTitle">Hours</h4>
+                                <p data-translate="contact.hoursText">Open 24/7<br>We're always here for you</p>
                             </div>
                         </div>
                     </div>
 
                     <div class="social-links">
-                        <h4>Follow Us</h4>
+                        <h4 data-translate="contact.followUs">Follow Us</h4>
                         <div class="social-icons">
                             <a href="https://www.instagram.com" target="_blank" class="social-icon">
                                 <i class="fa-brands fa-instagram"></i>
@@ -492,26 +513,26 @@
                 </div>
 
                 <div class="contact-form-wrapper">
-                    <h3>Send Us a Message</h3>
+                    <h3 data-translate="contact.formTitle">Send Us a Message</h3>
                     <form action="https://formspree.io/f/xeolrdde" method="POST" class="contact-form">
                         <div class="form-group">
-                            <label for="name">Your Name</label>
-                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            <label for="name" data-translate="contact.nameLabel">Your Name</label>
+                            <input type="text" id="name" name="name" data-translate="contact.namePlaceholder" placeholder="John Doe" required>
                         </div>
                         <div class="form-group">
-                            <label for="phone">Phone Number</label>
-                            <input type="tel" id="phone" name="phone" placeholder="+251 900 000 000" required>
+                            <label for="phone" data-translate="contact.phoneLabel">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" data-translate="contact.phonePlaceholder" placeholder="+251 900 000 000" required>
                         </div>
                         <div class="form-group">
-                            <label for="email">Email (Optional)</label>
-                            <input type="email" id="email" name="email" placeholder="john@example.com">
+                            <label for="email" data-translate="contact.emailLabel">Email (Optional)</label>
+                            <input type="email" id="email" name="email" data-translate="contact.emailPlaceholder" placeholder="john@example.com">
                         </div>
                         <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="4" placeholder="Your message or special requests..." required></textarea>
+                            <label for="message" data-translate="contact.messageLabel">Message</label>
+                            <textarea id="message" name="message" rows="4" data-translate="contact.messagePlaceholder" placeholder="Your message or special requests..." required></textarea>
                         </div>
                         <button type="submit" class="btn btn-primary full-width">
-                            <span>Send Message</span>
+                            <span data-translate="contact.sendBtn">Send Message</span>
                             <i class="ri-send-plane-fill"></i>
                         </button>
                     </form>
@@ -529,11 +550,11 @@
                         <img src="images/logo.png" alt="Rozi Logo">
                         <span>Rozi Traditional Foods</span>
                     </a>
-                    <p class="footer-description">
+                    <p class="footer-description" data-translate="footer.description">
                         Bringing authentic Ethiopian cuisine to your table with love and tradition since 2014.
                     </p>
                     <div class="payment-methods">
-                        <h4>We Accept</h4>
+                        <h4 data-translate="footer.weAccept">We Accept</h4>
                         <div class="payment-icons">
                             <img src="images/CBE.png" alt="CBE">
                             <img src="images/telebirr.png" alt="Telebirr">
@@ -543,30 +564,30 @@
                 </div>
 
                 <div class="footer-col">
-                    <h4>Quick Links</h4>
+                    <h4 data-translate="footer.quickLinks">Quick Links</h4>
                     <ul class="footer-links">
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about">Our Story</a></li>
-                        <li><a href="#menu">Menu</a></li>
-                        <li><a href="#specialties">Specialties</a></li>
-                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#home" data-translate="nav.home">Home</a></li>
+                        <li><a href="#about" data-translate="nav.ourStory">Our Story</a></li>
+                        <li><a href="#menu" data-translate="nav.menu">Menu</a></li>
+                        <li><a href="#specialties" data-translate="nav.specialties">Specialties</a></li>
+                        <li><a href="#contact" data-translate="nav.contact">Contact</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-col">
-                    <h4>Our Branches</h4>
+                    <h4 data-translate="footer.branches">Our Branches</h4>
                     <ul class="footer-links">
-                        <li><i class="ri-map-pin-line"></i> Bole - Main Branch</li>
-                        <li><i class="ri-map-pin-line"></i> Piazza</li>
-                        <li><i class="ri-map-pin-line"></i> Megenagna</li>
+                        <li><i class="ri-map-pin-line"></i> <span data-translate="footer.branchMain">Bole - Main Branch</span></li>
+                        <li><i class="ri-map-pin-line"></i> <span data-translate="footer.branchPiazza">Piazza</span></li>
+                        <li><i class="ri-map-pin-line"></i> <span data-translate="footer.branchMegenagna">Megenagna</span></li>
                     </ul>
                 </div>
 
                 <div class="footer-col">
-                    <h4>Newsletter</h4>
-                    <p>Subscribe to get special offers and updates</p>
+                    <h4 data-translate="footer.newsletter">Newsletter</h4>
+                    <p data-translate="footer.newsletterDesc">Subscribe to get special offers and updates</p>
                     <form class="newsletter-form">
-                        <input type="email" placeholder="Your email" required>
+                        <input type="email" data-translate="footer.emailPlaceholder" placeholder="Your email" required>
                         <button type="submit">
                             <i class="ri-send-plane-fill"></i>
                         </button>
@@ -575,8 +596,8 @@
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; 2024 Rozi Traditional Foods. All Rights Reserved.</p>
-                <p>Developed by <a href="https://t.me/Singasoft" target="_blank">Singasoft</a></p>
+                <p><span data-translate="footer.copyright">&copy; 2024 Rozi Traditional Foods. All Rights Reserved.</span></p>
+                <p><span data-translate="footer.developedBy">Developed by</span> <a href="https://t.me/Singasoft" target="_blank">Singasoft</a></p>
             </div>
         </div>
     </footer>
@@ -590,37 +611,37 @@
     <div class="modal" id="orderModal">
         <div class="modal-content">
             <span class="modal-close">&times;</span>
-            <h2>Place Your Order</h2>
+            <h2 data-translate="modal.title">Place Your Order</h2>
             <form action="https://formspree.io/f/xeolrdde" method="POST" class="order-form">
                 <input type="hidden" name="item" id="modalItem">
                 <input type="hidden" name="price" id="modalPrice">
                 
                 <div class="form-group">
-                    <label>Item</label>
+                    <label data-translate="modal.item">Item</label>
                     <input type="text" id="modalItemDisplay" readonly>
                 </div>
                 <div class="form-group">
-                    <label>Price</label>
+                    <label data-translate="modal.price">Price</label>
                     <input type="text" id="modalPriceDisplay" readonly>
                 </div>
                 <div class="form-group">
-                    <label for="orderName">Your Name</label>
+                    <label for="orderName" data-translate="modal.name">Your Name</label>
                     <input type="text" id="orderName" name="name" required>
                 </div>
                 <div class="form-group">
-                    <label for="orderPhone">Phone Number</label>
+                    <label for="orderPhone" data-translate="modal.phone">Phone Number</label>
                     <input type="tel" id="orderPhone" name="phone" required>
                 </div>
                 <div class="form-group">
-                    <label for="orderLocation">Delivery Location</label>
+                    <label for="orderLocation" data-translate="modal.location">Delivery Location</label>
                     <input type="text" id="orderLocation" name="location" required>
                 </div>
                 <div class="form-group">
-                    <label for="orderNote">Special Instructions (Optional)</label>
+                    <label for="orderNote" data-translate="modal.note">Special Instructions (Optional)</label>
                     <textarea id="orderNote" name="note" rows="3"></textarea>
                 </div>
                 <button type="submit" class="btn btn-primary full-width">
-                    <span>Confirm Order</span>
+                    <span data-translate="modal.confirm">Confirm Order</span>
                     <i class="ri-check-line"></i>
                 </button>
             </form>
@@ -629,6 +650,7 @@
    </main>
 
    <script src="scrollreveal.min.js"></script>
+   <script src="translations.js"></script>
    <script src="script.js"></script>   
 </body>
 </html>
