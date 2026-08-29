@@ -3,403 +3,854 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Twisters Fried-Chicken</title>
-    <meta name="title" content="Twisters">
-    <meta name="description" content="website developed by Singasoft">
-    <link rel="icon" href="./favicom.svg" type="image/svg+xml">
+    <title>Rozi Traditional Foods - Authentic Ethiopian Cuisine</title>
+    <meta name="title" content="Rozi Traditional Foods">
+    <meta name="description" content="Experience authentic Ethiopian traditional foods with modern flavors">
     <link rel="stylesheet" href="style.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="icon" href="images/logo.png" type="image/svg+xml">
-
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+   <!-- Navigation -->
    <header class="header" id="header">
-   <nav class="nav container">
+   <nav class="nav">
     <a href="#" class="nav-logo">
-        <img src="images/logo.png" alt="image">
-        <span>Fried <br> Chicken</span>
+        <img src="images/logo.png" alt="Rozi Logo">
+        <span>Rozi<br><small>Traditional Foods</small></span>
     </a>
     <div class="nav-menu" id="nav-menu"> 
         <ul class="nav-list">
-            <li>
-                <a href="#home" class="nav-link active-link">HOME</a>
-            </li>
-            <li>
-                <a href="#about" class="nav-link">ABOUT US</a>
-            </li>
-            <li>
-                <a href="#order" class="nav-link">MENU</a>
-            </li>
-            <li>
-                <a href="#combo" class="nav-link">COMBO</a>
-            </li>
-            <li>
-                <a href="#contact" class="nav-link">CONTACT</a>
-            </li>
+            <li><a href="#home" class="nav-link active-link" data-translate="nav.home">Home</a></li>
+            <li><a href="#about" class="nav-link" data-translate="nav.ourStory">Our Story</a></li>
+            <li><a href="#menu" class="nav-link" data-translate="nav.menu">Menu</a></li>
+            <li><a href="#specialties" class="nav-link" data-translate="nav.specialties">Specialties</a></li>
+            <li><a href="#contact" class="nav-link" data-translate="nav.contact">Contact</a></li>
         </ul>
         <div class="nav-close" id="nav-close">
-            <i class="ri-close-large-line">&#x2715</i>
+            <i class="ri-close-line"></i>
         </div>
     </div>
-    <div class="nav-toggle" id="nav-toggle">
-        <i class="ri-apps-2-fill"></i>
+    <div class="nav-actions">
+        <!-- Language Selector -->
+        <div class="language-selector">
+            <button class="language-btn" id="languageBtn">
+                <i class="ri-translate-2"></i>
+                <span class="current-lang">EN</span>
+            </button>
+            <div class="language-dropdown" id="languageDropdown">
+                <button class="lang-option" data-lang="en">
+                    <span class="lang-flag">🇬🇧</span>
+                    <span>English</span>
+                </button>
+                <button class="lang-option" data-lang="om">
+                    <span class="lang-flag">🇪🇹</span>
+                    <span>Afaan Oromo</span>
+                </button>
+                <button class="lang-option" data-lang="am">
+                    <span class="lang-flag">🇪🇹</span>
+                    <span>አማርኛ</span>
+                </button>
+            </div>
+        </div>
+        <a href="tel:+251904121209" class="nav-phone">
+            <i class="ri-phone-fill"></i>
+        </a>
+        <div class="nav-toggle" id="nav-toggle">
+            <i class="ri-menu-line"></i>
+        </div>
     </div>
    </nav>
    </header>
 
    <main class="main">
-    <section class="home section" id="home">
-        <div class="home-container container grid">
-            <div class="home-data">
-                <h1 class="home-title">
-                    Crispy  &<br>
-                    Tasty <span>Fried</span><br>
-                    <span>Chicken</span>
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-container container">
+            <div class="hero-content">
+                <span class="hero-badge" data-translate="hero.badge">🌾 Authentic Traditional Foods</span>
+                <h1 class="hero-title" data-translate="hero.title">
+                    Taste the <span class="gradient-text">Heritage</span><br>
+                    of Bale
                 </h1>
-                <p class="home-description">
-                come and enjoy our fried chicken with "the secret ingridients"
+                <p class="hero-description" data-translate="hero.description">
+                    Experience the rich flavors and timeless recipes passed down through generations. 
+                    Every dish tells a story of tradition, culture, and love.
                 </p>
-                <a href="#about" class="button">About Twisters Fried-Chicken</a>
-                <img src="images/chicken-dam-1.png" alt="Fried-Chicken" class="home1">
-                <img src="images/chicken-dam-5.png" alt="Fried-Chicken" class="home2">
-            </div>
-            <div class="home-images">
-                <img src="images/Copilot_20251004_154927.png" alt="" class="home_img">
-                <img src="images/chicken-dam-1.png" alt="" class="home3">
-                <img src="images/chicken-dam-2.png" alt="" class="home4">
-                <img src="images/chicken-dam-4.png" alt="" class="home5">
-
-            </div>
-        </div>
-    </section>
-
-    <section class="about section" id="about">
-        <div class="about-container container grid">
-            <div class="about-data">
-                <span class="section-subtitle">you'll want to try</span>
-                <h2 class="section-title">More <span>than <br> one bite</h2></span>
-                <p class="about-description">
-                    At Twisters Fried Chicken, we believe great food tells a story—and ours begins with a legendary rooster and a sizzling dream.
-                    
-                    Born in the heart of Addis Ababa, Twisters Fried Chicken blends bold East African spirit with crispy, golden perfection. Our secret? A signature spice mix inspired by local flavors, paired with a crunch that keeps you coming back for more.
-                    
-                    We’re not just serving fried chicken—we’re serving comfort, community, and a little bit of magic in every bite. Whether you're grabbing a quick lunch or sharing a bucket with friends, Twisters is where flavor meets soul.</p>
-                <a href="#order" class="button order">Order Fried-Chicken</a>
-            </div>
-            <div class="about-images">
-              <img src="images/Copilot_20251004_160404.png" alt="image" class="about-image1">
-              <img src="images/cop.png" alt="image" class="about-image2">
-              <span class="about-tooltip1">Crispy & <br>Tasty</span>
-              <span class="about-tooltip2">Best Recipe <br> Since 1997</span>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">
+                        <span data-translate="hero.exploreBtn">Explore Menu</span>
+                        <i class="ri-arrow-right-line"></i>
+                    </a>
+                    <a href="#about" class="btn btn-outline">
+                        <span data-translate="hero.storyBtn">Our Story</span>
+                    </a>
                 </div>
-        </div>
-    </section>
-
-    <section class="order section" id="order">
-        <h2 class="section-title" id="order">The Tastiest <br>& <span>Most Bitten</span></h2>
-        <section class="menu-section">
-            <div class="menu-grid">
-                <div class="menu-item">
-                    <img src="images/Copilot_20250929_180331.png" alt="Fried Chicken 2 Piece" class="menu1">
-                    <h4>Fried Chicken 2 Piece</h4>
-                    <p>Fried Chicken 2 Piece</p>
-                    <span class="price">777 ETB</span>
-                  
-                    <form action="https://formspree.io/f/xeolrdde" method="POST" class="order-form">
-                      <input type="hidden" name="item" value="Fried Chicken 2 Piece">
-                      <input type="hidden" name="price" value="777 ETB">
-                  
-                      <input type="text" name="name" placeholder="Your Name" required>
-                      <input type="tel" name="phone" placeholder="Phone Number" required>
-                      <input type="text" name="location" placeholder="Delivery Location" required>
-                  
-                      <button type="submit" class="order-now-btn">Order Now</button>
-                    </form>
-                  </div>
-                  
-                  <div class="menu-item">
-                    <img src="images/a723154a-b6e4-470a-b20b-f8cf7f2ba7d1.jfif" alt="Fried Chicken 3 Piece" class="menu2">
-                    <h4>Fried Chicken 3 Piece</h4>
-                    <p>Fried Chicken 3 Piece</p>
-                    <span class="price">850.50 ETB</span>
-                  
-                    <form action="https://formspree.io/f/xeolrdde" method="POST" class="order-form">
-                      <input type="hidden" name="item" value="Fried Chicken 3 Piece">
-                      <input type="hidden" name="price" value="850.50 ETB">
-                  
-                      <input type="text" name="name" placeholder="Your Name" required>
-                      <input type="tel" name="phone" placeholder="Phone Number" required>
-                      <input type="text" name="location" placeholder="Delivery Location" required>
-                  
-                      <button type="submit" class="order-now-btn">Order Now</button>
-                    </form>
-                  </div>
-                  
-                  <div class="menu-item">
-                    <img src="images/492244c1-b339-4f5f-806e-e7e0275560e4.jfif" alt="Fried Chicken 4 Piece" class="menu3">
-                    <h4>Fried Chicken 4 Piece</h4>
-                    <p>Fried Chicken 4 Piece</p>
-                    <span class="price">1102.50 ETB</span>
-                  
-                    <form action="https://formspreeio/f/xeolrdde" method="POST" class="order-form">
-                      <input type="hidden" name="item" value="Fried Chicken 4 Piece">
-                      <input type="hidden" name="price" value="1102.50 ETB">
-                  
-                      <input type="text" name="name" placeholder="Your Name" required>
-                      <input type="tel" name="phone" placeholder="Phone Number" required>
-                      <input type="text" name="location" placeholder="Delivery Location" required>
-                  
-                      <button type="submit" class="order-now-btn">Order Now</button>
-                    </form>
-                  </div>
-                  
-                  <div class="menu-item">
-                    <img src="images/554dfa58-b4b3-4475-a898-0572610395b8.jfif" alt="Chicken Shawarma" class="menu4">
-                    <h4>Chicken Shawarma</h4>
-                    <p>Chicken Shawarma</p>
-                    <span class="price">504.00 ETB</span>
-                  
-                    <form action="https://formspree.io/f/xeolrdde" method="POST" class="order-form">
-                      <input type="hidden" name="item" value="Chicken Shawarma">
-                      <input type="hidden" name="price" value="504.00 ETB">
-                  
-                      <input type="text" name="name" placeholder="Your Name" required>
-                      <input type="tel" name="phone" placeholder="Phone Number" required>
-                      <input type="text" name="location" placeholder="Delivery Location" required>
-                  
-                      <button type="submit" class="order-now-btn">Order Now</button>
-                    </form>
-                  </div>
-                  
-                  <div class="menu-item">
-                    <img src="images/Copilot_20250929_182053.png" alt="Special Shawarma" class="menu5">
-                    <h4>Special Shawarma</h4>
-                    <p>Special Shawarma</p>
-                    <span class="price">640.50 ETB</span>
-                  
-                    <form action="https://formspree.io/f/xeolrdde" method="POST" class="order-form">
-                      <input type="hidden" name="item" value="Special Shawarma">
-                      <input type="hidden" name="price" value="640.50 ETB">
-                  
-                      <input type="text" name="name" placeholder="Your Name" required>
-                      <input type="tel" name="phone" placeholder="Phone Number" required>
-                      <input type="text" name="location" placeholder="Delivery Location" required>
-                  
-                      <button type="submit" class="order-now-btn">Order Now</button>
-                    </form>
-                  </div>
-                  
-              <div class="menu-item Half">
-                <img src="images/Copilot_20250929_185710.png" alt="Half Roasted Chicken" class="menu6">
-                <h4>Half Roasted Chicken</h4>
-                <p>Half Roasted Chicken</p>
-                <span class="price">1197.00 ETB</span>
-              
-                <form action="https://formspree.io/f/xeolrdde" method="POST" class="order-form">
-                  <input type="hidden" name="item" value="Half Roasted Chicken">
-                  <input type="hidden" name="price" value="1197.00 ETB">
-              
-                  <input type="text" name="name" placeholder="Your Name" required>
-                  <input type="tel" name="phone" placeholder="Phone Number" required>
-                  <input type="text" name="location" placeholder="Delivery Location" required>
-              
-                  <button type="submit" class="order-now-btn">Order Now</button>
-                </form>
-              </div>
-              
-
-              <div class="menu-item">
-                <img src="images/Copilot_20250929_223027.png" alt="Full Roasted Chicken" class="menu7">
-                <h4>Full Roasted Chicken</h4>
-                <p>Full Roasted Chicken</p>
-                <span class="price">2331.00 ETB</span>
-              
-                <form action="https://formspree.io/f/xeolrdde" method="POST" class="order-form">
-                  <input type="hidden" name="item" value="Full Roasted Chicken">
-                  <input type="hidden" name="price" value="2331.00 ETB">
-              
-                  <input type="text" name="name" placeholder="Your Name" required>
-                  <input type="tel" name="phone" placeholder="Phone Number" required>
-                  <input type="text" name="location" placeholder="Delivery Location" required>
-              
-                  <button type="submit" class="order-now-btn">Order Now</button>
-                </form>
-              </div>
-              
-              <div class="menu-item">
-                <img src="images/Copilot_20250929_195049.png" alt="Chicken Burger" class="menu8">
-                <h4>Chicken Burger</h4>
-                <p>Chicken Burger</p>
-                <span class="price">724.50 ETB</span>
-              
-                <form action="https://formspree.io/f/xeolrdde" method="POST" class="order-form">
-                  <input type="hidden" name="item" value="Chicken Burger">
-                  <input type="hidden" name="price" value="724.50 ETB">
-              
-                  <input type="text" name="name" placeholder="Your Name" required>
-                  <input type="tel" name="phone" placeholder="Phone Number" required>
-                  <input type="text" name="location" placeholder="Delivery Location" required>
-              
-                  <button type="submit" class="order-now-btn">Order Now</button>
-                </form>
-              </div>
-              
-            </div>
-          </section>
-          
-
-    </section>
-
-    <section class="combo section" id="combo">
-        <h2 class="section-title">
-            <span>Delicious</span><br>Combo
-        </h2>
-        <div class="combo-container container grid">
-            <div class="combo-content">
-                <img src="images/combo-img.png" alt="image" class="combo-image">
-                <div class="combo-numbers">
-                     <div class="combo-number">
-                        <span>1</span>
-                        <i class="ri-arrow-up-s-line"></i>
-                     </div>
-                     <div class="combo-number">
-                        <span>2</span>
-                        <i class="ri-arrow-up-s-line"></i>
-                     </div>
-                     <div class="combo-number">
-                        <span>3</span>
-                        <i class="ri-arrow-up-s-line"></i>
-                     </div>
-                </div>
-                <div class="combo-titles">
-                    <h1 class="combo-title">COMBO</h1>
-                    <h1 class="combo-title">COMBO</h1>
-                    <h1 class="combo-title">COMBO</h1>
-                    <h1 class="combo-title">COMBO</h1>
-                    <h1 class="combo-title">COMBO</h1>
-                    <h1 class="combo-title">COMBO</h1>
-
-                </div>
-                <div class="combo-data data1">
-                    <div class="combo-info"><b>Special Combo</b><br><span>enough for 3 friends</span></div>
-                   <h2>3030.00 ETB</h2>
-                </div>
-                <div class="combo-data data2">
-                    <div class="combo-info"><b>Special Combo</b><br><span>enough for 3 friends</span></div>
-                   <h2>3640.00 ETB</h2>
-                </div>
-                <div class="combo-data data3">
-                    <div class="combo-info"><b>Special Combo</b><br><span>enough for 3 friends</span></div>
-                   <h2>4050.00 ETB</h2>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="contact section" id="contact">
-      <div class="contact-container container grid">
-          <div class="contact-data">
-                 <h2 class="contact-title">
-                    <span>FLAVOR</span><br>
-                    THAT <br>
-                    STAYS IN <br>
-                    THE MOUTH
-                 </h2>
                 
-                 <img src="images/chicken-dam-6.png" alt="image" class="contact-1">
-                 <img src="images/chicken-dam-4.png" alt="image" class="contact-2">
-                 <img src="images/chicken-dam-1.png" alt="image" class="contact-3">
-                 <img src="images/chicken-dam-2.png" alt="image" class="contact-4">
-          </div>
-          <div class="contact-info grid">
-               <div>
-                <h3 class="contact-subtitle">Contact Us</h3>
-                <div class="contact-social">
-                    <a href="https://www.instagram.com/singa10_jr?igsh=MWUwa29kc21heGtodA==" target="_blank" class="contact-social-link">
-                        <i class="fa-brands fa-instagram"></i>
-                    </a>
-                    <a href="https://www.facebook.com/singjr.man" target="_blank" class="contact-social-link">
-                        <i class="fa-brands fa-facebook"></i>
-                    </a>
-                    <a href="https://t.me/jack181222" target="_blank" class="contact-social-link">
-                        <i class="fa-brands fa-telegram"></i>
-                    </a>
-                </div>
-               </div>
-               <div>
-                <h3 class="contact-subtitle">Delivery</h3>
-                <address class="contact-address">
-                   +251900085951 <br>
-                   +251949292418
-                </address>
-               </div>
-               <div>
-                <h3 class="contact-subtitle">Location</h3>
-                <address class="contact-address">
-                  Addis Ababa,Bole  
-                </address>
-               </div>
-               <div>
-                <h3 class="contact-subtitle">We Are Open</h3>
-                <address class="contact-address">
-                   24/7 
-                </address>
-               </div>
-               
-          </div>
-      </div>
-    </section>
-    <footer class="footer">
-        <div class="footer-container container grid">
-            <a href="#" class="footer-logo only-logo">
-                <img src="images/logo.png" alt="logo image">
-                <span>Twisters <br> Fried Chicken
-            </a>
-
-            <div class="footer-content grid">
-                <div>
-                    <h3 class="footer-title">Branches</h3>
-                    <div class="footer-social">
-                        <a href="https://www.instagram.com/singa10_jr?igsh=MWUwa29kc21heGtodA==" target="_blank" class="footer-social-link">
-                            <h6 class="footer-logo Bole">
-                                <img src="images/logo.png" alt="logo image">Bole
-                            </h6> 
-                        </a>
-                        <a href="https://www.facebook.com/singjr.man" target="_blank" class="footer-social-link">
-                            <h6 class="footer-logo Piazza">
-                                <img src="images/logo.png" alt="logo image">Piassa
-                            </h6> 
-                        </a>
-                        <a href="https://t.me/jack181222" target="_blank" class="footer-social-link">
-                            <h6 class="footer-logo Megenagna">
-                                <img src="images/logo.png" alt="logo image">Megenagna
-                            </h6> 
-                        </a>
+                <!-- Stats -->
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3 data-translate="hero.stat1Title">5+</h3>
+                        <p data-translate="hero.stat1Text">Years Experience</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3 data-translate="hero.stat2Title">8+</h3>
+                        <p data-translate="hero.stat2Text">Traditional Dishes</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3 data-translate="hero.stat3Title">100%</h3>
+                        <p data-translate="hero.stat3Text">Authentic Recipes</p>
                     </div>
                 </div>
-                <div class="pay-container">
-                    <h3 class="footer-title">Payment Methods</h3>
-                    <div class="footer-pay">
-                        <img src="images/CBE.png" alt="master card" class="footer-pay-card">
-                        <img src="images/telebirr.png" alt="master card" class="footer-pay-card">
-                        <img src="images/BAO.png" alt="master card" class="footer-pay-card">
+            </div>
+            
+            <div class="hero-image-wrapper">
+                <div class="hero-image-bg"></div>
+                <img src="imagess/michu.jpg" alt="Traditional Ethiopian Food" class="hero-image">
+                <div class="floating-card card-1">
+                    <i class="ri-restaurant-line"></i>
+                    <div>
+                        <p class="card-label" data-translate="hero.specialDish">Special Dish</p>
+                        <h4>Buratue</h4>
                     </div>
                 </div>
-                <div>
-                    <h3 class="footer-title"></h3>
+                <div class="floating-card card-2">
+                    <i class="ri-star-fill"></i>
+                    <div>
+                        <p class="card-label" data-translate="hero.rating">Rating</p>
+                        <h4>4.9 ⭐</h4>
+                    </div>
                 </div>
             </div>
         </div>
-        <span class="footer-copy">
-            © All Rights Reserved | Twisters Fried-Chicken 2024 |developed by <a href="https://t.me/Singasoft" target="_blank">Singasoft</a>
-        </span>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <p data-translate="hero.scrollText">Scroll to explore</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="about-container container">
+            <div class="section-header">
+                <span class="section-badge" data-translate="about.badge">Our Story</span>
+                <h2 class="section-title" data-translate="about.title">Preserving Traditions,<br><span class="gradient-text">One Dish at a Time</span></h2>
+                <p class="section-description" data-translate="about.description">
+                    For over a decade, Rozi Traditional Foods has been serving authentic Ethiopian cuisine 
+                    with recipes passed down through generations.
+                </p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image-grid">
+                    <div class="about-img-wrapper main-img">
+                        <img src="imagess/burato.jpg" alt="Traditional Ethiopian Dish" class="about-img">
+                        <div class="img-badge">
+                            <i class="ri-award-fill"></i>
+                            <span data-translate="about.awardBadge">Award Winning</span>
+                        </div>
+                    </div>
+                    <div class="about-img-wrapper">
+                        <img src="imagess/chororsa.webp" alt="Traditional Food" class="about-img">
+                    </div>
+                    <div class="about-img-wrapper">
+                        <img src="imagess/merqa.jpg" alt="Ethiopian Cuisine" class="about-img">
+                    </div>
+                </div>
+                
+                <div class="about-text">
+                    <h3 data-translate="about.heading">A Journey Through Oromia, Bale Heritage</h3>
+                    <p data-translate="about.paragraph1">
+                        At Rozi Traditional Foods, we believe that every meal is a celebration of culture, 
+                        history, and family. Our kitchen is where ancient recipes meet passionate cooking, 
+                        creating an unforgettable dining experience.
+                    </p>
+                    <p data-translate="about.paragraph2">
+                        From the aromatic spices of our signature wats to the soft, spongy texture of 
+                        fresh injera, every dish is crafted with love and respect for Ethiopian culinary traditions.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="ri-leaf-line"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4 data-translate="about.feature1Title">Fresh Ingredients</h4>
+                                <p data-translate="about.feature1Text">100% organic and locally sourced</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="ri-time-line"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4 data-translate="about.feature2Title">Traditional Methods</h4>
+                                <p data-translate="about.feature2Text">Time-honored cooking techniques</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="ri-heart-line"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4 data-translate="about.feature3Title">Made with Love</h4>
+                                <p data-translate="about.feature3Text">Every dish prepared with care</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#menu" class="btn btn-primary">
+                        <span data-translate="about.viewMenuBtn">View Our Menu</span>
+                        <i class="ri-arrow-right-line"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu section" id="menu">
+        <div class="menu-container container">
+            <div class="section-header">
+                <span class="section-badge" data-translate="menu.badge">Our Menu</span>
+                <h2 class="section-title" data-translate="menu.title">Discover Our <span class="gradient-text">Traditional Delights</span></h2>
+                <p class="section-description" data-translate="menu.description">
+                    Each dish is prepared with authentic Ethiopian spices and traditional cooking methods
+                </p>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-card-image">
+                        <img src="imagess/burato.jpg" alt="Beyaynetu">
+                        <span class="menu-badge" data-translate="menu.popular">Popular</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-translate="menu.beyaynetu.name">Buratue</h3>
+                            <span class="price">450 ETB</span>
+                        </div>
+                        <p data-translate="menu.beyaynetu.desc">It is a rich, high-value delicacy reserved for massive cultural celebrations, major holidays, and honored guests.</p>
+                        <div class="menu-card-footer">
+                            <span class="spice-level">
+                                <i class="ri-fire-fill"></i>
+                                <i class="ri-fire-fill"></i>
+                                <i class="ri-fire-line"></i>
+                            </span>
+                            <button class="btn-order" data-item="Beyaynetu" data-price="450">
+                                <i class="ri-shopping-cart-line"></i> <span data-translate="menu.orderNow">Order Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-card-image">
+                        <img src="imagess/chororsa.webp" alt="Doro Wat">
+                        <span class="menu-badge chef-special" data-translate="menu.chefSpecial">Chef's Special</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-translate="menu.doroWat.name">stiff Bale porridge</h3>
+                            <span class="price">550 ETB</span>
+                        </div>
+                        <p data-translate="menu.doroWat.desc">It is a dense, smooth, and heavy porridge traditionally made from dry-roasted barley flour cooked rapidly in boiling water.</p>
+                        <div class="menu-card-footer">
+                            <span class="spice-level">
+                                <i class="ri-fire-fill"></i>
+                                <i class="ri-fire-fill"></i>
+                                <i class="ri-fire-fill"></i>
+                            </span>
+                            <button class="btn-order" data-item="Doro Wat" data-price="550">
+                                <i class="ri-shopping-cart-line"></i> <span data-translate="menu.orderNow">Order Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-card-image">
+                        <img src="imagess/merqa.jpg" alt="Tibs">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-translate="menu.tibs.name">Barley Porridge</h3>
+                            <span class="price">600 ETB</span>
+                        </div>
+                        <p data-translate="menu.tibs.desc">The cooked dough is shaped into a mound in a large bowl, and a deep well is carved right into the center.</p>
+                        <div class="menu-card-footer">
+                            <span class="spice-level">
+                                <i class="ri-fire-fill"></i>
+                                <i class="ri-fire-fill"></i>
+                                <i class="ri-fire-line"></i>
+                            </span>
+                            <button class="btn-order" data-item="Tibs" data-price="600">
+                                <i class="ri-shopping-cart-line"></i> <span data-translate="menu.orderNow">Order Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-card-image">
+                        <img src="imagess/michu.jpg" alt="Kitfo">
+                        <span class="menu-badge new" data-translate="menu.new">New</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-translate="menu.kitfo.name">Chororsa</h3>
+                            <span class="price">650 ETB</span>
+                        </div>
+                        <p data-translate="menu.kitfo.desc">Ethiopian steak tartare seasoned with spiced butter and mitmita</p>
+                        <div class="menu-card-footer">
+                            <span class="spice-level">
+                                <i class="ri-fire-fill"></i>
+                                <i class="ri-fire-fill"></i>
+                                <i class="ri-fire-fill"></i>
+                            </span>
+                            <button class="btn-order" data-item="Kitfo" data-price="650">
+                                <i class="ri-shopping-cart-line"></i> <span data-translate="menu.orderNow">Order Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-card-image">
+                        <img src="images/chicken5.jfif" alt="Shiro">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-translate="menu.shiro.name">Shiro Wat</h3>
+                            <span class="price">350 ETB</span>
+                        </div>
+                        <p data-translate="menu.shiro.desc">Chickpea flour stew with authentic Ethiopian spices</p>
+                        <div class="menu-card-footer">
+                            <span class="spice-level">
+                                <i class="ri-fire-fill"></i>
+                                <i class="ri-fire-fill"></i>
+                                <i class="ri-fire-line"></i>
+                            </span>
+                            <button class="btn-order" data-item="Shiro Wat" data-price="350">
+                                <i class="ri-shopping-cart-line"></i> <span data-translate="menu.orderNow">Order Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-card-image">
+                        <img src="images/chicken3.jfif" alt="Gomen">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-translate="menu.gomen.name">Chiken</h3>
+                            <span class="price">300 ETB</span>
+                        </div>
+                        <p data-translate="menu.gomen.desc">Collard greens cooked with garlic, ginger, and spices</p>
+                        <div class="menu-card-footer">
+                            <span class="spice-level">
+                                <i class="ri-fire-fill"></i>
+                                <i class="ri-fire-line"></i>
+                                <i class="ri-fire-line"></i>
+                            </span>
+                            <button class="btn-order" data-item="Gomen" data-price="300">
+                                <i class="ri-shopping-cart-line"></i> <span data-translate="menu.orderNow">Order Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section" id="testimonials">
+        <div class="testimonials-container container">
+            <div class="section-header">
+                <span class="section-badge">Testimonials</span>
+                <h2 class="section-title">What Our <span class="gradient-text">Customers Say</span></h2>
+                <p class="section-description">
+                    Hear from our satisfied customers about their amazing dining experiences
+                </p>
+            </div>
+
+            <div class="testimonials-wrapper">
+                <!-- Navigation Arrows -->
+                <button class="testimonial-nav prev-btn" id="prevTestimonial">
+                    <i class="ri-arrow-left-s-line"></i>
+                </button>
+                <button class="testimonial-nav next-btn" id="nextTestimonial">
+                    <i class="ri-arrow-right-s-line"></i>
+                </button>
+
+                <!-- Testimonials Slider -->
+                <div class="testimonials-slider" id="testimonialsSlider">
+                    <!-- Testimonial Card 1 -->
+                    <div class="testimonial-card active">
+                        <div class="testimonial-quote-icon">
+                            <i class="ri-double-quotes-l"></i>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Absolutely amazing! The Doro Wat was perfectly spiced and the injera was fresh. 
+                            This is authentic Ethiopian cuisine at its finest. I've been coming here for years and it never disappoints."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="images/chicken1.png" alt="Customer">
+                            </div>
+                            <div class="author-info">
+                                <h4>Abebe Bekele</h4>
+                                <p>Food Enthusiast</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Card 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote-icon">
+                            <i class="ri-double-quotes-l"></i>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Best traditional food in Bale Robe! The atmosphere is warm and welcoming, and the staff are incredibly friendly. 
+                            The Kitfo is a must-try. Highly recommend for anyone seeking authentic Ethiopian flavors!"
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="images/chicken2.jfif" alt="Customer">
+                            </div>
+                            <div class="author-info">
+                                <h4>Sara Mohammed</h4>
+                                <p>Restaurant Critic</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Card 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote-icon">
+                            <i class="ri-double-quotes-l"></i>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-half-fill"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Every dish is prepared with such care and attention to detail. The Buratue platter is outstanding! 
+                            Great value for money and the portions are generous. Will definitely be back!"
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="images/chicken3.jfif" alt="Customer">
+                            </div>
+                            <div class="author-info">
+                                <h4>Daniel Tesfaye</h4>
+                                <p>Regular Customer</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Card 4 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote-icon">
+                            <i class="ri-double-quotes-l"></i>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Rozi Traditional Foods brings back childhood memories! The taste is exactly like my grandmother used to make. 
+                            Perfect seasoning, perfect preparation. This is home cooking at a restaurant level!"
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="images/chicken4.jfif" alt="Customer">
+                            </div>
+                            <div class="author-info">
+                                <h4>Meseret Alemu</h4>
+                                <p>Chef</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Card 5 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote-icon">
+                            <i class="ri-double-quotes-l"></i>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Fantastic experience from start to finish! The service is impeccable and the food is simply divine. 
+                            I brought my international friends here and they were blown away by the flavors. A true gem!"
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="images/chicken5.jfif" alt="Customer">
+                            </div>
+                            <div class="author-info">
+                                <h4>Yohannes Girma</h4>
+                                <p>Business Owner</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Dots -->
+                <div class="testimonial-dots" id="testimonialDots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                    <span class="dot" data-slide="4"></span>
+                </div>
+            </div>
+
+            <!-- Statistics -->
+            <div class="testimonials-stats">
+                <div class="stat-box">
+                    <div class="stat-icon">
+                        <i class="ri-user-heart-fill"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="500">0</h3>
+                    <p>Happy Customers</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">
+                        <i class="ri-star-smile-fill"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="4.9">0</h3>
+                    <p>Average Rating</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">
+                        <i class="ri-restaurant-2-fill"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="50">0</h3>
+                    <p>Dishes Served Daily</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">
+                        <i class="ri-award-fill"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="5">0</h3>
+                    <p>Years of Excellence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section class="specialties section" id="specialties">
+        <div class="specialties-container container">
+            <div class="section-header">
+                <span class="section-badge" data-translate="specialties.badge">Special Combos</span>
+                <h2 class="section-title" data-translate="specialties.title">Our <span class="gradient-text">Signature Platters</span></h2>
+                <p class="section-description" data-translate="specialties.description">
+                    Perfect for sharing with family and friends
+                </p>
+            </div>
+
+            <div class="specialty-cards">
+                <div class="specialty-card">
+                    <div class="specialty-number">01</div>
+                    <img src="imagess/burato.jpg" alt="Family Platter" class="specialty-img">
+                    <div class="specialty-content">
+                        <h3 data-translate="specialties.combo1.name">Family Feast</h3>
+                        <p data-translate="specialties.combo1.desc">A generous selection of our most popular dishes, perfect for 4-5 people</p>
+                        <ul class="specialty-features">
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo1.item1">Buratue</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo1.item2">Tibs</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo1.item3">Beyaynetu</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo1.item4">Fresh Injera</span></li>
+                        </ul>
+                        <div class="specialty-footer">
+                            <span class="specialty-price">1,800 ETB</span>
+                            <button class="btn-order" data-item="Family Feast" data-price="1800">
+                                <span data-translate="specialties.orderNow">Order Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="specialty-card featured">
+                    <div class="specialty-number">02</div>
+                    <div class="featured-badge" data-translate="specialties.bestValue">Best Value</div>
+                    <img src="imagess/michu.jpg" alt="Deluxe Combo" class="specialty-img">
+                    <div class="specialty-content">
+                        <h3 data-translate="specialties.combo2.name">Deluxe Combo</h3>
+                        <p data-translate="specialties.combo2.desc">Premium selection with both meat and vegetarian options for 6-8 people</p>
+                        <ul class="specialty-features">
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo2.item1">michu</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo2.item2">Doro Wat</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo2.item3">Full Vegetarian Platter</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo2.item4">Traditional Coffee</span></li>
+                        </ul>
+                        <div class="specialty-footer">
+                            <span class="specialty-price">2,500 ETB</span>
+                            <button class="btn-order" data-item="Deluxe Combo" data-price="2500">
+                                <span data-translate="specialties.orderNow">Order Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="specialty-card">
+                    <div class="specialty-number">03</div>
+                    <img src="imagess/chororsa.webp" alt="Vegan Delight" class="specialty-img">
+                    <div class="specialty-content">
+                        <h3 data-translate="specialties.combo3.name">Vegan Delight</h3>
+                        <p data-translate="specialties.combo3.desc">100% plant-based traditional dishes for 3-4 people</p>
+                        <ul class="specialty-features">
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo3.item1">Chororsa</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo3.item2">Gomen</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo3.item3">Misir Wat</span></li>
+                            <li><i class="ri-check-line"></i> <span data-translate="specialties.combo3.item4">Fresh Injera</span></li>
+                        </ul>
+                        <div class="specialty-footer">
+                            <span class="specialty-price">1,200 ETB</span>
+                            <button class="btn-order" data-item="Vegan Delight" data-price="1200">
+                                <span data-translate="specialties.orderNow">Order Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="contact-container container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <span class="section-badge" data-translate="contact.badge">Get In Touch</span>
+                    <h2 class="section-title" data-translate="contact.title">Visit Us & Taste<br><span class="gradient-text">The Tradition</span></h2>
+                    <p data-translate="contact.description">Come experience the authentic flavors of Ethiopia in a warm and welcoming atmosphere.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4 data-translate="contact.locationTitle">Location</h4>
+                                <p data-translate="contact.locationText">Bale Robe, Oromia<br>union Building 2nd Flaor</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="ri-phone-line"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4 data-translate="contact.phoneTitle">Phone</h4>
+                                <p data-translate="contact.phoneText">+251 904 121 209<br>+251 900 085 951</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="ri-time-line"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4 data-translate="contact.hoursTitle">Hours</h4>
+                                <p data-translate="contact.hoursText">Open 24/7<br>We're always here for you</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4 data-translate="contact.followUs">Follow Us</h4>
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com" target="_blank" class="social-icon">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="https://www.facebook.com" target="_blank" class="social-icon">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+                            <a href="https://t.me" target="_blank" class="social-icon">
+                                <i class="fa-brands fa-telegram"></i>
+                            </a>
+                            <a href="https://tiktok.com" target="_blank" class="social-icon">
+                                <i class="fa-brands fa-tiktok"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h3 data-translate="contact.formTitle">Send Us a Message</h3>
+                    <form action="https://formspree.io/f/xeolrdde" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <label for="name" data-translate="contact.nameLabel">Your Name</label>
+                            <input type="text" id="name" name="name" data-translate="contact.namePlaceholder" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" data-translate="contact.phoneLabel">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" data-translate="contact.phonePlaceholder" placeholder="+251 900 000 000" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-translate="contact.emailLabel">Email (Optional)</label>
+                            <input type="email" id="email" name="email" data-translate="contact.emailPlaceholder" placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-translate="contact.messageLabel">Message</label>
+                            <textarea id="message" name="message" rows="4" data-translate="contact.messagePlaceholder" placeholder="Your message or special requests..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">
+                            <span data-translate="contact.sendBtn">Send Message</span>
+                            <i class="ri-send-plane-fill"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="#" class="footer-logo">
+                        <img src="images/logo.png" alt="Rozi Logo">
+                        <span>Rozi Traditional Foods</span>
+                    </a>
+                    <p class="footer-description" data-translate="footer.description">
+                        Bringing authentic Ethiopian cuisine to your table with love and tradition since 2014.
+                    </p>
+                    <div class="payment-methods">
+                        <h4 data-translate="footer.weAccept">We Accept</h4>
+                        <div class="payment-icons">
+                            <img src="images/CBE.png" alt="CBE">
+                            <img src="images/telebirr.png" alt="Telebirr">
+                            <img src="images/BAO.png" alt="Bank of Abyssinia">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-translate="footer.quickLinks">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" data-translate="nav.home">Home</a></li>
+                        <li><a href="#about" data-translate="nav.ourStory">Our Story</a></li>
+                        <li><a href="#menu" data-translate="nav.menu">Menu</a></li>
+                        <li><a href="#specialties" data-translate="nav.specialties">Specialties</a></li>
+                        <li><a href="#contact" data-translate="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-translate="footer.branches">Our Branches</h4>
+                    <ul class="footer-links">
+                        <li><i class="ri-map-pin-line"></i> <span data-translate="footer.branchMain">bale Robe - Union Building 2nd floar</span></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-translate="footer.newsletter">Newsletter</h4>
+                    <p data-translate="footer.newsletterDesc">Subscribe to get special offers and updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" data-translate="footer.emailPlaceholder" placeholder="Your email" required>
+                        <button type="submit">
+                            <i class="ri-send-plane-fill"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p><span data-translate="footer.copyright">&copy; 2026 Rozi Traditional Foods. All Rights Reserved.</span></p>
+                <p><span data-translate="footer.developedBy">Developed by</span> <a href="https://t.me/Singasoft" target="_blank">Singasoft</a></p>
+            </div>
+        </div>
     </footer>
-<a href="#" id="scroll-up" class="scrollup">
-    <i class="ri-arrow-up-line"></i>
-</a>
+
+    <!-- Scroll to Top -->
+    <a href="#" id="scroll-up" class="scrollup">
+        <i class="ri-arrow-up-line"></i>
+    </a>
+
+    <!-- Order Modal -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2 data-translate="modal.title">Place Your Order</h2>
+            <form action="https://formspree.io/f/xeolrdde" method="POST" class="order-form">
+                <input type="hidden" name="item" id="modalItem">
+                <input type="hidden" name="price" id="modalPrice">
+                
+                <div class="form-group">
+                    <label data-translate="modal.item">Item</label>
+                    <input type="text" id="modalItemDisplay" readonly>
+                </div>
+                <div class="form-group">
+                    <label data-translate="modal.price">Price</label>
+                    <input type="text" id="modalPriceDisplay" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="orderName" data-translate="modal.name">Your Name</label>
+                    <input type="text" id="orderName" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="orderPhone" data-translate="modal.phone">Phone Number</label>
+                    <input type="tel" id="orderPhone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="orderLocation" data-translate="modal.location">Delivery Location</label>
+                    <input type="text" id="orderLocation" name="location" required>
+                </div>
+                <div class="form-group">
+                    <label for="orderNote" data-translate="modal.note">Special Instructions (Optional)</label>
+                    <textarea id="orderNote" name="note" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">
+                    <span data-translate="modal.confirm">Confirm Order</span>
+                    <i class="ri-check-line"></i>
+                </button>
+            </form>
+        </div>
+    </div>
    </main>
+
    <script src="scrollreveal.min.js"></script>
-  <script src="script.js"></script>   
+   <script src="translations.js"></script>
+   <script src="script.js"></script>   
 </body>
 </html>
