@@ -375,3 +375,132 @@ document.head.appendChild(style);
 
 console.log('%c🌍 Multilingual Support Active', 'color: #d4621f; font-size: 16px; font-weight: bold;');
 console.log('%cLanguages: English | Afaan Oromo | አማርኛ', 'color: #2d5016; font-size: 12px;');
+
+
+// ============================================
+// Testimonials Slider Functionality
+// ============================================
+
+let currentSlide = 0;
+const testimonialCards = document.querySelectorAll('.testimonial-card');
+const dots = document.querySelectorAll('.dot');
+const prevBtn = document.getElementById('prevTestimonial');
+const nextBtn = document.getElementById('nextTestimonial');
+
+function showSlide(index) {
+  // Remove active class from all cards and dots
+  testimonialCards.forEach(card => card.classList.remove('active'));
+  dots.forEach(dot => dot.classList.remove('active'));
+  
+  // Add active class to current card and dot
+  testimonialCards[index].classList.add('active');
+  dots[index].classList.add('active');
+  
+  currentSlide = index;
+}
+
+function nextSlide() {
+  currentSlide = (currentSlide + 1) % testimonialCards.length;
+  showSlide(currentSlide);
+}
+
+function prevSlide() {
+  currentSlide = (currentSlide - 1 + testimonialCards.length) % testimonialCards.length;
+  showSlide(currentSlide);
+}
+
+// Event listeners for navigation buttons
+if (prevBtn) {
+  prevBtn.addEventListener('click', prevSlide);
+}
+
+if (nextBtn) {
+  nextBtn.addEventListener('click', nextSlide);
+}
+
+// Event listeners for dots
+dots.forEach((dot, index) => {
+  dot.addEventListener('click', () => {
+    showSlide(index);
+  });
+});
+
+// Auto-play testimonials
+let testimonialInterval = setInterval(nextSlide, 5000);
+
+// Pause auto-play on hover
+const testimonialsSlider = document.getElementById('testimonialsSlider');
+if (testimonialsSlider) {
+  testimonialsSlider.addEventListener('mouseenter', () => {
+    clearInterval(testimonialInterval);
+  });
+  
+  testimonialsSlider.addEventListener('mouseleave', () => {
+    testimonialInterval = setInterval(nextSlide, 5000);
+  });
+}
+
+// ============================================
+// Counter Animation for Statistics
+// ============================================
+
+function animateCounter(element) {
+  const target = parseFloat(element.getAttribute('data-target'));
+  const duration = 2000; // 2 seconds
+  const step = target / (duration / 16); // 60fps
+  let current = 0;
+  
+  const isDecimal = target % 1 !== 0;
+  
+  const counter = setInterval(() => {
+    current += step;
+    
+    if (current >= target) {
+      element.textContent = isDecimal ? target.toFixed(1) + '+' : Math.floor(target) + '+';
+      clearInterval(counter);
+    } else {
+      element.textContent = isDecimal ? current.toFixed(1) : Math.floor(current);
+    }
+  }, 16);
+}
+
+// Intersection Observer for counter animation
+const statNumbers = document.querySelectorAll('.stat-number');
+const observerOptions = {
+  threshold: 0.5,
+  rootMargin: '0px'
+};
+
+const statsObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      animateCounter(entry.target);
+      statsObserver.unobserve(entry.target);
+    }
+  });
+}, observerOptions);
+
+statNumbers.forEach(stat => {
+  statsObserver.observe(stat);
+});
+
+// ============================================
+// Keyboard Navigation for Testimonials
+// ============================================
+
+document.addEventListener('keydown', (e) => {
+  const testimonialsSection = document.querySelector('.testimonials');
+  const rect = testimonialsSection?.getBoundingClientRect();
+  
+  // Check if testimonials section is in viewport
+  if (rect && rect.top < window.innerHeight && rect.bottom > 0) {
+    if (e.key === 'ArrowLeft') {
+      prevSlide();
+    } else if (e.key === 'ArrowRight') {
+      nextSlide();
+    }
+  }
+});
+
+console.log('%c✨ Testimonials Slider Active', 'color: #d4621f; font-size: 14px; font-weight: bold;');
+console.log('%c5 Customer Reviews | Auto-play: 5s', 'color: #2d5016; font-size: 12px;');
